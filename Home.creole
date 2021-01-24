@@ -1,0 +1,3 @@
+Welcome to the Drums_soundboard wiki!
+
+This is the first project we made in the Udemy's bootcamp course. A simple soundboard in vanilla javascript
